@@ -74,7 +74,6 @@ yarn install
 ```
 
 ### 2. Biến môi trường
-
 Sao chép `.env.example` thành `.env` và điền giá trị:
 
 ```env
